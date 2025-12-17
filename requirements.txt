@@ -1,0 +1,15 @@
+# Core dependencies
+Flask==3.0.0
+requests==2.31.0
+
+# MCP Server
+mcp>=0.9.0
+
+# Rate limiting (optional but recommended)
+Flask-Limiter==3.5.0
+
+# Environment management
+python-dotenv==1.0.0
+
+# Better logging (optional)
+colorlog==6.8.0
